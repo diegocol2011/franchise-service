@@ -57,23 +57,23 @@ curl -X DELETE "http://localhost:8080/api/franchises/123/branches/456/products/7
 ```
 5. Actualizar stock de un producto:
 ```bash
-curl -X PATCH "http://localhost:8080/franchises/123/branches/456/products/789/stock?stock=100"
+curl -X PATCH "http://localhost:8080/api/franchises/123/branches/456/products/789/stock?stock=100"
 ```
 6. Obtener productos con máximo stock:
 ```bash
-curl -X GET "http://localhost:8080/franchises/123/products/max-stock"
+curl -X GET "http://localhost:8080/api/franchises/123/products/max-stock"
 ```
 7. Actualizar nombre de la franquicia:
 ```bash
-curl -X PATCH "http://localhost:8080/franchises/123?name=Franquicia+Renovada"
+curl -X PATCH "http://localhost:8080/api/franchises/123?name=Franquicia+Renovada"
 ```
 8. Actualizar nombre de una sucursal :
 ```bash
-curl -X PATCH "http://localhost:8080/franchises/123/branches/456?name=Sucursal+Centro"
+curl -X PATCH "http://localhost:8080/api/franchises/123/branches/456?name=Sucursal+Centro"
 ```
 9. Actualizar nombre de un producto :
 ```bash
-curl -X PATCH "http://localhost:8080/franchises/123/branches/456/products/789?name=Pepsi"
+curl -X PATCH "http://localhost:8080/api/franchises/123/branches/456/products/789?name=Pepsi"
 ```
 
 ## Ejecutar tests localmente
