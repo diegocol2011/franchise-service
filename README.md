@@ -76,9 +76,5 @@ curl -X PATCH "http://localhost:8080/franchises/123/branches/456?name=Sucursal+C
 curl -X PATCH "http://localhost:8080/franchises/123/branches/456/products/789?name=Pepsi"
 ```
 
-## Features swagger
-- Swagger UI for Spring Boot: http://localhost:8080/swagger-ui/index.html
-- OpenAPI JSON en http://localhost:8080/v3/api-docs
-
 ## Ejecutar tests localmente
 - Spring Boot (Gradle): `./gradlew test`
