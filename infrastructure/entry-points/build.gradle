@@ -1,0 +1,9 @@
+dependencies {
+    implementation project(':model')
+    implementation project(':usecase')
+    testImplementation project(':app-service')
+}
+
+test {
+    useJUnitPlatform()
+}
